@@ -1,10 +1,10 @@
-# MAPA-GOLD · GOLD GEO 2.2
+# MAPA-GOLD · GOLD GEO 2.3
 
 ## Abrir aplicación
 
 Escritorio y móvil: https://doctopanda.github.io/MAPA-GOLD/ . La publicación anterior fue comprobada mediante captura del usuario; el despliegue de 2.2 requiere comprobación visual.
 
-## Vista cartográfica 2.2
+## Vista cartográfica 2.2–2.3
 
 Mapa a toda la superficie disponible, cabecera de 49 px, panel plegable de 300 px en escritorio, panel superpuesto inicialmente cerrado en móvil y modo Solo mapa con botón de salida (o Escape). OpenStreetMap por defecto, ajuste de opacidad, encuadre dinámico de Sonora, desplazamiento y zoom. Se conservan los filtros, el importador local y la reproducción semanal.
 
@@ -19,3 +19,7 @@ Fuente secundaria basada en INEGI 2025: https://github.com/MacWilliXD/INEGI-geoj
 
 ## Uso
 Abre el sitio y selecciona el archivo local GOLD_GEO_AGREGADOS_LOCAL.json. Filtra agente, variante, año, semana y estado textual. Los registros no equivalen a casos ni pacientes únicos. Sin datos importados el mapa muestra N/D.
+
+## GOLD GEO 2.3 · análisis territorial
+
+Regionalización de los seis distritos obtenida del catálogo de AURA-GEO (`index.html`, blob `d53e56d67ea362c9da20577f08f4abe8fee2fadb`), conciliada con las 72 claves municipales de MAPA-GOLD. Los conteos del catálogo son DS01=32, DS02=7, DS03=17, DS04=8, DS05=5, DS06=3. Regionalización de referencia, pendiente de validación institucional. El filtro distrital limita las estadísticas y el ranking; el selector municipal enfoca y muestra el perfil temporal sin alterar el total distrital. La participación (%) usa únicamente registros homologados de la selección territorial y temporal; no es incidencia ni positividad. El perfil semanal abarca el periodo filtrado completo. Se conserva la vista v2.2 en `checkpoint/geo-v2.2-map-first`. Pruebas de lógica con datos sintéticos: 72 polígonos, filtrado DS04, denominador, serie semanal y restauración territorial; prueba visual del nuevo despliegue pendiente. No se publicó información LESP.
