@@ -1,0 +1,14 @@
+{
+  "schema": "gold.biome.weekly.v1",
+  "source": "REEMPLAZAR POR FUENTE, VERSION, METODO Y COBERTURA",
+  "columns": [
+    "cvegeo",
+    "domingo_iso",
+    "tmean_c",
+    "tmax_c",
+    "tmin_c",
+    "precip_mm",
+    "humidity_pct"
+  ],
+  "rows": []
+}
