@@ -1,10 +1,14 @@
-# MAPA-GOLD · GOLD GEO 2.0
+# MAPA-GOLD · GOLD GEO 2.2
 
 ## Abrir aplicación
 
-Dirección prevista de escritorio y móvil: https://doctopanda.github.io/MAPA-GOLD/ (pendiente de activar y verificar GitHub Pages).
+Escritorio y móvil: https://doctopanda.github.io/MAPA-GOLD/ . La publicación anterior fue comprobada mediante captura del usuario; el despliegue de 2.2 requiere comprobación visual.
 
-## Activación única
+## Vista cartográfica 2.2
+
+Mapa a toda la superficie disponible, cabecera de 49 px, panel plegable de 300 px en escritorio, panel superpuesto inicialmente cerrado en móvil y modo Solo mapa con botón de salida (o Escape). OpenStreetMap por defecto, ajuste de opacidad, encuadre dinámico de Sonora, desplazamiento y zoom. Se conservan los filtros, el importador local y la reproducción semanal.
+
+## Activación única (ya realizada por el usuario)
 Settings → Pages → Build and deployment → Deploy from a branch → main → / (root) → Save.
 
 ## Privacidad
