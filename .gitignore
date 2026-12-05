@@ -1,0 +1,16 @@
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.parquet
+*.db
+*.sqlite*
+*.zip
+*.json
+!sonora.geojson
+*.html
+!index.html
+/data/
+/private/
+/exports/
+.env*
