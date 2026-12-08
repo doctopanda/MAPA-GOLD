@@ -1,4 +1,4 @@
-# MAPA-GOLD · GOLD GEO 2.6
+# MAPA-GOLD · GOLD GEO 3.0 BRIDGE
 
 ## Abrir aplicación
 
@@ -12,7 +12,7 @@ Mapa a toda la superficie disponible, cabecera de 49 px, panel plegable de 300 p
 Settings → Pages → Build and deployment → Deploy from a branch → main → / (root) → Save.
 
 ## Privacidad
-Este repositorio público contiene únicamente código del visor y cartografía municipal de referencia (72 municipios). No contiene resultados LESP ni agregados reales. El usuario puede cargar el JSON agregado autorizado desde su dispositivo; se procesa en memoria del navegador y no se envía a GitHub. OpenStreetMap solicita teselas públicas de la zona visible. No publicar archivos clínicos ni agregados sensibles; celdas pequeñas pueden permitir reidentificación. No existe autenticación: la aplicación pública no es un repositorio seguro de datos. Revisar cambios del código antes de cargar información real.
+Este repositorio público contiene únicamente código del visor y cartografía municipal de referencia (72 municipios). No contiene resultados LESP ni agregados reales. El usuario puede cargar el JSON agregado autorizado desde su dispositivo; se procesa en memoria del navegador y no se envía a GitHub. OpenStreetMap solicita teselas públicas de la zona visible. No publicar archivos clínicos ni agregados sensibles; celdas pequeñas pueden permitir reidentificación. Desde 3.0 existe acceso autenticado a la capa central OMNIS con membresía explícita y MFA. El sitio público sigue sin ser un repositorio seguro de datos; el acceso se controla en Supabase. Revisar cambios del código antes de cargar información real.
 
 ## Cartografía
 Fuente secundaria basada en INEGI 2025: https://github.com/MacWilliXD/INEGI-geojson/blob/main/geojson_descargas/AGEM_26.geojson (blob 526e180444cecda76b773562d09858d7b329e4bd). Solo geometría, clave y nombre municipal; simplificación 0.0012 grados. No apta para deslindes. Validación topológica pendiente. © OpenStreetMap contributors para el fondo de calles: https://www.openstreetmap.org/copyright.
@@ -46,3 +46,7 @@ Se empareja cada semana de registros LESP con clima del mismo municipio, exactam
 Mapa: escala fija de correlación -1 a +1 (azul negativa, dorado positiva, claro cerca de cero, gris N/D), dispersión y perfil de nueve rezagos al elegir municipio. Ranking exploratorio por magnitud absoluta de r. Altitud y características territoriales estáticas, series meteorológicas reales y modelos multivariables pendientes. Mantener fuera del repositorio agregados LESP y resultados derivados de datos sensibles. No se agregaron servicios externos ni scripts de terceros; solo se conserva OSM para teselas visibles.
 
 Checkpoint: `checkpoint/geo-v2.5-nexus`. Prueba sintética: 12 semanas locales elegibles, 10 pares válidos a rezago 2, r=1, clima faltante N/D, duplicados y fechas inválidas rechazados, 72 polígonos conservados y regreso a volumen normal (105 registros). Pruebas lógicas con DOM simulado, no comprobación visual en Pages.
+
+## GOLD GEO 3.0 · BRIDGE
+
+Acceso privado a los agregados OMNIS de GOLD VAULT. Abrir Centro de capas, iniciar sesión con el usuario autorizado y configurar/verificar TOTP. El navegador verifica cambios de versión cada 120 segundos mientras la sesión está activa. El JSON local sigue disponible como respaldo. La capa central cuenta menciones por agente, no informes únicos ni pacientes. NEXUS no calcula comenciones en el mismo informe con el formato por agente. Semanas dominicales, no SE oficial. No se publican datos epidemiológicos ni credenciales privadas en GitHub. Pruebas de RLS simuladas: usuario autorizado AAL1 bloqueado, usuario no miembro AAL2 bloqueado, miembro AAL2 permitido; 6,351 filas, 14,629 menciones, cero filas incompatibles. Pendiente prueba de inicio de sesión y MFA reales por el usuario. Checkpoint: checkpoint/geo-v2.6-before-bridge-2026-12-08.
